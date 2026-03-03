@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "department": {
+      "id": 101,
+      "name": "Engineering",
+      "manager": "Alice Smith"
+    },
+    "projects": [
+      {
+        "id": 201,
+        "name": "Data Pipeline",
+        "status": "active"
+      },
+      {
+        "id": 202,
+        "name": "ML Model",
+        "status": "completed"
+      }
+    ],
+    "address": {
+      "street": "123 Main St",
+      "city": "Pune",
+      "country": "India"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "department": {
+      "id": 102,
+      "name": "Marketing",
+      "manager": "Bob Johnson"
+    },
+    "projects": [
+      {
+        "id": 203,
+        "name": "Campaign Analytics",
+        "status": "active"
+      }
+    ],
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "Mumbai",
+      "country": "India"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Mike Wilson",
+    "email": "mike.wilson@example.com",
+    "department": {
+      "id": 101,
+      "name": "Engineering",
+      "manager": "Alice Smith"
+    },
+    "projects": [
+      {
+        "id": 204,
+        "name": "API Gateway",
+        "status": "planning"
+      }
+    ],
+    "address": {
+      "street": "789 Pine Rd",
+      "city": "Bangalore",
+      "country": "India"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Sarah Brown",
+    "email": "sarah.brown@example.com",
+    "department": {
+      "id": 103,
+      "name": "Sales",
+      "manager": "Carol Davis"
+    },
+    "projects": [
+      {
+        "id": 205,
+        "name": "CRM Integration",
+        "status": "active"
+      }
+    ],
+    "address": {
+      "street": "321 Elm St",
+      "city": "Delhi",
+      "country": "India"
+    }
+  },
+  {
+    "id": 5,
+    "name": "David Lee",
+    "email": "david.lee@example.com",
+    "depart
